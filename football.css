@@ -1,0 +1,27 @@
+body {
+    background-color: #ececec;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px;
+    text-align: center;
+}
+.player1 , .player2{
+    border: 2px solid #dbd8e3;
+    border-radius: 10px;
+    background-color: #e7eaf6;
+    padding:80px 20px;
+}
+button{
+    padding: 10px  15px;
+    border-radius: 5px;
+    background-color: #e7eaf6;
+    border: 2px solid #dbd8e3;
+    cursor: pointer;
+    font-size: 18px;
+}
+#score1, #score2 {
+    font-family: 'DSEG7 Classic', sans-serif;
+    font-size: 70px;
+    color: black;
+}
